@@ -18,7 +18,7 @@ us and we will fix the page.
 - **Nobody picks winners.** The game has no control for moving a
   player, healing one, dropping a tile by hand, or naming a winner. The
   only way a pot is paid is to be the last one standing.
-- **The winner takes the whole pot.** The only fee is 3% when you
+- **The winner takes the whole pot.** The only fee is 3.33% when you
   withdraw. There is no cut from the pot and no fee on entry beyond the
   posted buy-in.
 

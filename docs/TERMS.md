@@ -70,7 +70,7 @@ any kind.
 3.3 Conversion rates:
 
   - Deposit: 1 USDC credits 1,000 GQ.
-  - Withdrawal: 1,000 GQ pays out 0.97 USDC.
+  - Withdrawal: 1,000 GQ pays out 0.9667 USDC (a 3.33% house fee, taken at withdrawal; deposits are credited in full).
 
 The difference is our fee and is the principal consideration we receive
 for operating the Service. We may change these rates prospectively on

@@ -73,9 +73,9 @@ GQ is the in-game credit. It is **not** a token, not an NFT, not a coin
 you can trade. There was no presale and there is no mint.
 
 - **Deposit:** 1 USDC = 1,000 GQ
-- **Withdraw:** 1,000 GQ = 0.97 USDC
+- **Withdraw:** 1,000 GQ = 0.9667 USDC
 
-That 3% is the only cut the house takes. There is no rake on pots, no
+That 3.33% is the only cut the house takes. There is no rake on pots, no
 entry fee on top of the buy-in, and no charge for playing Practice.
 
 Deposits and withdrawals are USDC on Solana. You can withdraw to any

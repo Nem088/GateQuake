@@ -72,11 +72,11 @@ not actively playing with.**
 - Your wallet shows you the destination and amount before you sign.
   **Read that prompt every time.** It is the last thing standing between
   you and a mistake, and it is the reason the signature exists.
-- Withdrawals are 1,000 GQ = 0.97 USDC. The 3% is the only cut we take.
+- Withdrawals are 1,000 GQ = 0.9667 USDC. The 3.33% is the only cut we take.
 
 ### What we take, in full
 
-The 3% spread between depositing and withdrawing. That is the whole
+The 3.33% taken when you withdraw, with deposits credited in full. That is the whole
 business model. There is no rake on pots, no fee on entry beyond the
 posted buy-in, no charge to play Practice, and no subscription.
 

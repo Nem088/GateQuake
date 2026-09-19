@@ -12,13 +12,13 @@ Phantom is what we test against. Other Solana wallets that support
 message signing should work.
 
 **What is GQ?**
-The in-game credit. 1 USDC = 1,000 GQ when you deposit; 1,000 GQ = 0.97
+The in-game credit. 1 USDC = 1,000 GQ when you deposit; 1,000 GQ = 0.9667
 USDC when you withdraw. It is not a token, it is not tradeable, and
 there was never a presale. See
 [Fair play & security](SECURITY.md#your-money).
 
 **What does GateQuake charge?**
-The 3% spread between depositing and withdrawing. Nothing else — no
+The 3.33% taken when you withdraw. Deposits are credited in full. Nothing else — no
 rake on pots, no fee on top of a buy-in, no subscription.
 
 **What are the minimums?**

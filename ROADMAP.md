@@ -2,15 +2,15 @@
 
 Where things are, and what is next. Updated as things land.
 
-## Now — beta
+## Now: beta
 
 GateQuake is playable at [gatequake.com](https://gatequake.com) and is
-**in beta**. The Practice gate is open to everyone, free, no wallet
-required.
+**in beta**. Play free, free games and the Practice gate are open to
+everyone, with no wallet required.
 
 Paid gates are functional and settle correctly. What they have not had
 is a crowd. Everything so far has been verified by us and by automated
-tests — which catches a great deal, and never catches everything a real
+tests, which catches a great deal, and never catches everything a real
 population does in the first week.
 
 So we are calling it beta and behaving accordingly: opening slowly,
@@ -18,7 +18,7 @@ watching closely, and fixing fast. Start on the small tiers.
 
 **What beta does not mean here:** it does not mean your money is
 provisional. Pots settle in full, refunds work, withdrawals work. If a
-bug of ours ever costs you money, we will make you whole — tell us.
+bug of ours ever costs you money, we will make you whole. Tell us.
 
 ### Leaving beta
 
@@ -38,8 +38,10 @@ Those two are the only official GateQuake community channels. There is
 no official Reddit, Telegram or anything else. If you find one, it is
 not ours.
 
-The Discord has a full manual in it: controls, all four weapons with
-real damage numbers, the pods, the quake, and how the money works.
+The Discord has a full manual in it: controls for keyboard, controller
+and phone, all four melee weapons and all six guns with real damage
+numbers, free games, the pods, the creatures, the quake, and how the
+money works.
 
 > **On scams.** We have no token, no NFT, no presale, no airdrop and no
 > investment round. Anyone offering you any of those in our name is
@@ -56,6 +58,28 @@ real damage numbers, the pods, the quake, and how the money works.
 ## Changelog
 
 Notable player-facing changes.
+
+### 2026-11
+
+- **Free games.** Create Free Game and Join Free Game on the front
+  page: a full match with no stake, by invite link or from the public
+  list. No wallet, no buy-in, no pot.
+  ([how](docs/HOW_TO_PLAY.md#2-play-with-friends-free))
+- **Play free.** One button on the front page, straight into a practice
+  arena. No name, no sign-up.
+- **Lighter to run.** The arena takes far less work to draw, which
+  helps modest laptops and phones hold their frame rate.
+
+### 2026-09
+
+- **Guns.** Six of them, from a pistol to a sniper rifle. Nobody spawns
+  with one: they come out of chests on the arena floor.
+  ([how](docs/HOW_TO_PLAY.md#guns))
+- **Phone play.** Touch controls in the phone's browser, in landscape.
+  Every button can be moved, resized or hidden.
+- **A rebuilt look.** The fighters, the creatures, the sky and the
+  gates were rebuilt.
+- **Every key can be changed**, under Controls in the pause menu.
 
 ### 2026-08
 

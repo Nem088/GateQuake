@@ -20,12 +20,12 @@
 > **GateQuake is in beta.** The game is feature-complete and paid
 > matches settle correctly, but it has not yet been played at scale by a
 > real population. Expect rough edges, expect us to be fixing things,
-> and **stake accordingly** — small tiers first. We will drop the beta
+> and **stake accordingly**: small tiers first. We will drop the beta
 > label once there is a steady player base and the bugs a real crowd
 > finds have been fixed.
 >
-> Practice is free and unaffected. If you find a bug, please tell us —
-> see [reporting](docs/SECURITY.md#reporting-a-problem).
+> Practice and free games are free and unaffected. If you find a bug,
+> please tell us: see [reporting](docs/SECURITY.md#reporting-a-problem).
 
 ---
 
@@ -36,24 +36,37 @@ void. Periodic earthquakes shake the perimeter into the abyss and void
 random interior tiles, so the solid ground never stops shrinking. There
 is nowhere to camp. Last one alive wins.
 
-Combat is melee and thrown weapons — fists, knife, sword and hammer,
-each with four attack variants — alongside grenades, jetpacks and shield
-crystals that spawn through the match.
+Everyone starts with fists, a knife, a sword and a hammer, each with
+four attack variants. Guns come out of chests on the arena floor: six
+of them, from a pistol to a sniper rifle, and nobody spawns with one.
+Grenades, jetpacks and shield crystals spawn through the match, and the
+arena has creatures of its own. Half of them bite.
 
-**No download. No install. No wallet needed to try it.**
+**No download. No install. No account. No wallet needed to try it.**
+
+It runs in the browser: on a computer with mouse and keyboard or a
+controller, and on a phone with touch controls.
 
 ## Free to play, for real
 
-One **Practice** gate is completely free. No wallet, no deposit, no
-signature — the full game, with bots and creatures to fight. You can
-learn every mechanic without spending anything.
+**Play free** is the first button on the page. One press and you are in
+a practice arena with bots and creatures to fight: no wallet, no
+deposit, no signature, not even a name. It is the full game, and you
+can learn every mechanic without spending anything.
 
-Nine **paid gates** run escalating stakes. The winner of a paid match
-takes the entire pot.
+**Free games** are full matches with no stake, for you and whoever you
+bring. **Create Free Game** opens one and gives you a six-character
+code and an invite link. **Join Free Game** lists the public ones and
+takes a code for the private ones. Same arena, same collapsing floor,
+same last-one-standing rule. No wallet, no buy-in, no pot.
+
+**Enter Staked Gate** leads to the lobby of gates. One of them,
+**PRACTICE**, is the same free arena. Nine **paid gates** run
+escalating stakes, and the winner of a paid match takes the entire pot.
 
 | Gate | Buy-in | Winner takes (full room) |
 |---|---:|---:|
-| PRACTICE | Free | — |
+| PRACTICE | Free | no pot |
 | GRIT | 1 GQ | 36 GQ |
 | COPPER | 10 GQ | 360 GQ |
 | BRONZE | 100 GQ | 3.6K GQ |
@@ -76,7 +89,8 @@ you can trade. There was no presale and there is no mint.
 - **Withdraw:** 1,000 GQ = 0.9667 USDC
 
 That 3.33% is the only cut the house takes. There is no rake on pots, no
-entry fee on top of the buy-in, and no charge for playing Practice.
+entry fee on top of the buy-in, and no charge for Practice or free
+games.
 
 Deposits and withdrawals are USDC on Solana. You can withdraw to any
 Solana address you control.
@@ -85,7 +99,7 @@ Solana address you control.
 
 | | |
 |---|---|
-| [How to play](docs/HOW_TO_PLAY.md) | Controls, gates, and how a match runs |
+| [How to play](docs/HOW_TO_PLAY.md) | Free play, free games, controls, weapons and guns, and how a match runs |
 | [Match rules](docs/RULES.md) | Payouts, disconnects, refunds, gate requirements |
 | [How we keep it fair](docs/FAIRNESS.md) | What the server decides, what it checks, what it only watches, and what we cannot promise |
 | [Fair play & security](docs/SECURITY.md) | How results are decided and how funds are handled |
@@ -96,8 +110,15 @@ Solana address you control.
 
 ## Community
 
-Channels are being set up now — links land here as they open.
-See [ROADMAP.md](ROADMAP.md).
+| | |
+|---|---|
+| **Discord** | [discord.gg/jaAe4VPN5X](https://discord.gg/jaAe4VPN5X) |
+| **X** | [@GateQuake_BR](https://x.com/GateQuake_BR) |
+
+Those two are the only official GateQuake community channels. The
+Discord holds the full manual: every control, every weapon and gun with
+its real numbers, and how the money works. What changed and when is in
+[ROADMAP.md](ROADMAP.md).
 
 ---
 
